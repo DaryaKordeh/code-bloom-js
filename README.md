@@ -1,7 +1,9 @@
+<img src="image/codebloom.png" width="600">
+
+
 # CodeBloom
 Paste JavaScript code and watch it grow into a unique plant. The code is analyzed in your browser and never executed.
 
-<img src="image/codebloom.png" width="600">
 ## How code shapes the plant
 | Code              | Plant 
 
