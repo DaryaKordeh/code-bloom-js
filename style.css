@@ -1,0 +1,163 @@
+:root {
+    --night: #114841;
+    --paper: #f3f7ee;
+    --ink: #12312c;
+    --leaf: #8fd16a;
+    --petal: #ff6f91;
+    color-scheme: light
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+
+body {
+    font-family: Vazirmatn, system-ui, sans-serif;
+    background: var(--night);
+    color: var(--paper);
+    line-height: 1.8;
+    padding: 24px 16px
+}
+
+header,
+main {
+    max-width: 1100px;
+    margin: 0 auto
+}
+
+header {
+    margin-bottom: 20px
+}
+
+h1 {
+    font: 400 3.4rem/1.1 Lalezar, sans-serif;
+    direction: ltr;
+    text-align: right;
+    color: var(--leaf)
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    align-items: start
+}
+
+.soil {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0
+}
+
+textarea {
+    width: 100%;
+    height: 62vh;
+    min-height: 300px;
+    resize: vertical;
+    padding: 16px;
+    border-radius: 12px;
+    border: 2px solid #2f6b5f;
+    background: #092a25;
+    color: var(--paper);
+    font: 14px/1.7 ui-monospace, Consolas, monospace
+}
+
+figure {
+    background: var(--paper);
+    color: var(--ink);
+    padding: 14px;
+    border-radius: 4px;
+    box-shadow: 0 18px 40px #0006;
+    min-width: 0
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #b7c9b4
+}
+
+figcaption {
+    padding-top: 10px
+}
+
+#name {
+    display: block;
+    font-size: 1.25rem;
+    font-style: italic;
+    text-align: center
+}
+
+dl {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 18px;
+    margin: 8px 0
+}
+
+dl div {
+    display: flex;
+    gap: 6px
+}
+
+dd {
+    font-weight: 700
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px
+}
+
+figcaption .actions {
+    justify-content: center
+}
+
+button,
+.btn {
+    font: 700 .95rem Vazirmatn, sans-serif;
+    cursor: pointer;
+    border: 2px solid currentColor;
+    background: none;
+    color: inherit;
+    border-radius: 8px;
+    padding: 6px 16px
+}
+
+.primary {
+    background: var(--petal);
+    border-color: var(--petal);
+    color: var(--ink)
+}
+
+:focus-visible,
+.btn:focus-within {
+    outline: 3px solid var(--petal);
+    outline-offset: 2px
+}
+
+.note {
+    font-size: .82rem;
+    opacity: .75
+}
+
+figcaption .note {
+    text-align: center;
+    margin-top: 8px
+}
+
+@media(max-width:800px) {
+    main {
+        grid-template-columns: 1fr
+    }
+
+    textarea {
+        height: 36vh
+    }
+}
