@@ -1,4 +1,4 @@
-<img src="image/codebloom.png" width="600">
+<img src="image/codebloom.png" width="400">
 
 
 # CodeBloom
